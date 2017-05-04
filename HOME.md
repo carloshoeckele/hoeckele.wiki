@@ -1,10 +1,10 @@
-###Sistema Acadêmico
+### Sistema Acadêmico
 
-###Cadastro
+### Cadastro
 Cadastro de Turmas
 
-###Financeiro
+### Financeiro
 
-###Acadêmico
+### Acadêmico
 
-###Relatório
+### Relatório
