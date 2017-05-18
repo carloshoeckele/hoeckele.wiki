@@ -2,7 +2,7 @@
 1. Secretária 
 
 ### Pré-Condições
-1. Ter executado ****
+1. Ter executado 
 2. Ter executado ****
 
 ### Fluxo Principal
