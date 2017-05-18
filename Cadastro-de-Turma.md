@@ -2,11 +2,11 @@
 1. Secretária 
 
 ### Pré-Condições
-1. Ter executado 
-2. Ter executado ****
+1. Ter executado CDU [Cadastro de Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
+2. ter executado CDU [Cadastro de Disciplina](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Disciplina)
 
-### Fluxo Principal
-1. Usuário acessa o link "Cadastro de turmas"
+### Fluxos Principais 
+1. Usuário acessa o link "Cadastro de Turma" 
 2. Sistema mostra consulta de turmas já cadastradas (Nome, Curso,Ano,Disciplina)
 3. Usuário clica no botão "Cadastrar"
 4. Sistema abre a atela de cadastro (conforme protótipo anexo)
