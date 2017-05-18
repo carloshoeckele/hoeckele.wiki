@@ -2,11 +2,11 @@
 
 ### Cadastro
 * [Cadastro de Turma](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
-* [Cadastro de disciplina](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
-* [Cadastro de professor](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
-* [Cadastro de aluno](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
-* [Cadastro de responsável](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
-* [Cadastro de curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
+* [Cadastro de Disciplina](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Disciplina)
+* [Cadastro de Professor](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Professor)
+* [Cadastro de Aluno](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Aluno)
+* [Cadastro de Responsável](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Respons%C3%A1vel)
+* [Cadastro de Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
 
 ### Financeiro
 
