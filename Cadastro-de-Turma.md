@@ -32,8 +32,6 @@
 2. Ano
 3. Sala
 4. Disciplina
-5. Curso***
-
-### REGRAS DE NEGÓCIO
+5. [Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)GRAS DE NEGÓCIO
 1. RN1 - Validar nome da turma (tamanho minimo não permitir duplicado)
 2. RN2
