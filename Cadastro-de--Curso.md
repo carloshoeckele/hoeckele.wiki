@@ -13,7 +13,6 @@
 5. Usuário preenche as informações 
 6. Usuário clica no botão "Salvar"
 7. Sistema validar as regras de negócios (RN1,RN2)
-8. Sistema exibe mensagem "Informação salva com sucesso"
 
 ### Fluxos Alternativos
 # Alternativa ao passo 7
@@ -21,19 +20,13 @@
 2. Sistema válida RN1
 3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
 
-# Alternativas ao passo 3-(Passo 3)
-1. (Passo 1)
-2. (Passo 2)
-3. (Passo 3)
-
 ### ESTRUTURA DE DADOS
-# Turma
+# Curso
 1. Nome
-2. Ano
+2. Turma
 3. Sala
 4. Disciplina
-5. [Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
-
+5. Professor
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome da turma (tamanho minimo não permitir duplicado)
-2. RN2
+
