@@ -17,23 +17,20 @@
 
 ### Fluxos Alternativos
 # Alternativa ao passo 7
-1. Usuário não preenche nome da turma 
+1. Usuário não preenche nome 
 2. Sistema válida RN1
-3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
-
-# Alternativas ao passo 3-(Passo 3)
-1. (Passo 1)
-2. (Passo 2)
-3. (Passo 3)
+3. Sistema exibe mensagem "Nome do aluno deve ter  caracteres"
+4. Sistema não válida RN2
 
 ### ESTRUTURA DE DADOS
-# Turma
+# Aluno
 1. Nome
 2. Ano
 3. Sala
 4. Disciplina
 5. [Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
-
+6. CPF
 ### REGRAS DE NEGÓCIO
-1. RN1 - Validar nome da turma (tamanho minimo não permitir duplicado)
-2. RN2
+1. RN1 - Validar nome do aluno (tamanho minimo não permitir duplicado)
+2. RN2 - Não aceitar carácter especial 
+
