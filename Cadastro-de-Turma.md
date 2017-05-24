@@ -36,4 +36,4 @@
 
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome da turma (tamanho minimo não permitir duplicado)
-2. RN2
+
