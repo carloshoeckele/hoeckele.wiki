@@ -28,11 +28,11 @@ Efetuar Cadastro de Turma
 
 ### ESTRUTURA DE DADOS
 # Turma
-1. Nome
-2. Ano
-3. Sala
-4. Disciplina
-5. [Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
+
+1. Ano
+2. Sala
+3. Disciplina
+4. [Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
 
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome da turma (tamanho minimo não permitir duplicado)
