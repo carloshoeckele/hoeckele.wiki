@@ -1,3 +1,6 @@
+### Descrição
+Efetuar Cadastro de Disciplina
+
 ### Atores 
 1. Secretária 
 
@@ -32,5 +35,5 @@
 
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome da Disciplina (tamanho minimo não permitir duplicado)
-2. RN2
+
 
