@@ -3,10 +3,10 @@
 
 ### Pré-Condições
 1. Ter executado CDU [Cadastro de Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
-2. ter executado CDU [Cadastro de Disciplina](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Disciplina)
+2. ter executado CDU [Cadastro de Professor](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Professor)
 
 ### Fluxos Principais 
-1. Usuário acessa o link "Cadastro de Turma" 
+1. Usuário acessa o link "Cadastro de Disciplina" 
 2. Sistema mostra consulta de turmas já cadastradas (Nome, Curso,Ano,Disciplina)
 3. Usuário clica no botão "Cadastrar"
 4. Sistema abre a atela de cadastro (conforme protótipo anexo)
@@ -17,7 +17,7 @@
 
 ### Fluxos Alternativos
 # Alternativa ao passo 7
-1. Usuário não preenche nome da turma 
+1. Usuário não preenche nome da Disciplina 
 2. Sistema válida RN1
 3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
 
@@ -27,14 +27,14 @@
 3. (Passo 3)
 
 ### ESTRUTURA DE DADOS
-# Turma
+# Disciplina
 1. Nome
 2. Ano
 3. Sala
-4. Disciplina
+4. Professor
 5. [Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
 
 ### REGRAS DE NEGÓCIO
-1. RN1 - Validar nome da turma (tamanho minimo não permitir duplicado)
+1. RN1 - Validar nome da Disciplina (tamanho minimo não permitir duplicado)
 2. RN2
 
