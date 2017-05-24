@@ -29,9 +29,8 @@ Efetuar Cadastro de Aluno
 1. Nome
 2. Ano
 3. Sala
-4. Disciplina
-5. Curso
-6. CPF
+4. Curso
+5. CPF
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome do aluno (tamanho minimo não permitir duplicado)
 2. RN2 - Não aceitar carácter especial 
