@@ -30,7 +30,7 @@ Efetuar Cadastro de Aluno
 2. Ano
 3. Sala
 4. Disciplina
-5. [Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
+5. Curso
 6. CPF
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome do aluno (tamanho minimo não permitir duplicado)
