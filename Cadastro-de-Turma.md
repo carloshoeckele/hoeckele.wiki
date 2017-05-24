@@ -32,8 +32,7 @@ Efetuar Cadastro de Turma
 1. Ano
 2. Sala
 3. Disciplina
-4. [Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
-
+4. Curso
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome da turma (tamanho minimo não permitir duplicado)
 
