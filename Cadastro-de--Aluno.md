@@ -1,6 +1,8 @@
 ### Atores 
 1. Secretária 
-
+### Pré-Condições
+1. Ter executado CDU [Cadastro de Disciplina](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Disciplina)
+2. ter executado CDU [Cadastro de Turma](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
 
 ### Fluxos Principais 
 1. Usuário acessa o link "Cadastro de Aluno" 
