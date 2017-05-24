@@ -3,7 +3,7 @@
 
 
 ### Fluxos Principais 
-1. Usuário acessa o link "Cadastro de Responsavel" 
+1. Usuário acessa o link "Cadastro de Responsável" 
 2. Sistema mostra consulta de turmas já cadastradas (Nome, Curso,Ano,Disciplina)
 3. Usuário clica no botão "Cadastrar"
 4. Sistema abre a atela de cadastro (conforme protótipo anexo)
@@ -16,7 +16,7 @@
 # Alternativa ao passo 7
 1. Usuário não preenche nome da turma 
 2. Sistema válida RN1
-3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
+3. Sistema exibe mensagem "Nome de Responsável deve ter 5 caracteres"
 
 # Alternativas ao passo 3-(Passo 3)
 1. (Passo 1)
@@ -30,5 +30,5 @@
 3. CPF
 
 ### REGRAS DE NEGÓCIO
-1. RN1 - Validar nome da turma (tamanho minimo não permitir duplicado)
+1. RN1 - Validar nome de Responsável  (tamanho minimo não permitir duplicado)
 
