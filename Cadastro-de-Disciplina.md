@@ -31,8 +31,7 @@ Efetuar Cadastro de Disciplina
 2. Ano
 3. Sala
 4. Professor
-5. [Curso](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Curso)
-
+5. Curso
 ### REGRAS DE NEGÓCIO
 1. RN1 - Validar nome da Disciplina (tamanho minimo não permitir duplicado)
 
