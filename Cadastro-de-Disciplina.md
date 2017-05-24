@@ -21,10 +21,6 @@
 2. Sistema válida RN1
 3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
 
-# Alternativas ao passo 3-(Passo 3)
-1. (Passo 1)
-2. (Passo 2)
-3. (Passo 3)
 
 ### ESTRUTURA DE DADOS
 # Disciplina
