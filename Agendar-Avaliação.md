@@ -8,14 +8,13 @@ Realizar o agendamento da prova.
 
 ### FLUXO PRINCIPAL
 
-1. Usuário acessa o "Agendamento de avaliação";
-1. Sistema mostra as turmas disponíveis;
-1. Usuário pesquisa nome da turma;
-1. Usuário seleciona a turma que desejar;
-1. Sistema valida regra RN1 - Verificar os dados do professor;
-1. Sistema valida regra RN2 - Não permitir agendar avaliação professores com problema de autenticação;
-1. Sistema mostra as avaliações da turma;
-1. Usuário seleciona opção "Finalizar agendamento".
+1. Usuário acessa o Agendamento de avaliação.
+1. Sistema mostra as turmas disponíveis.
+1. Usuário pesquisa nome da turma.
+1. Usuário seleciona a turma que desejar.
+1. Sistema valida regra RN1 - Verificar os dados do professor.
+1. Sistema mostra as avaliações da turma.
+1. Usuário seleciona opção Finalizar agendamento.
 
 ### FLUXO ALTERNATIVOS
 
@@ -36,4 +35,3 @@ Realizar o agendamento da prova.
 ### REGRAS DE NEGÓCIO
 
 1. RN1 - Verificar os dados do professor;
-1. RN2 - Não permitir agendar avaliação professores com problema de autenticação.
