@@ -23,8 +23,7 @@ Digitar notas das avaliações
 1. Usuário seleciona o bimestre desejado
 1. Usuário clica em "inserir nota"
 1. Usuário digita as notas
-1. Sistema valida regra RN1 - Nota não pode ser menor que 1,00
-1. Sistema valida regra RN2 - Nota não pode ser maior que 10,00
+1. Sistema valida regra RN1 - Nota tem que ser ente 1,00 a 10,00
 1. Usuário seleciona opção "Finalizar"
 1. Sistema atualiza notas do aluno
 
@@ -32,15 +31,8 @@ Digitar notas das avaliações
 
 # Alternativa ao passo 9
 
-1. Usuário digita nota inferior a 1,00
-1. Sistema exibe mensagem "Nota inválida"
-1. Sistema não grava a nota
+1. Usuário digita nota entre 1,00 a 10,00
 
-# Alternativa ao passo 10
-
-1. Usuário digita nota superior a 10,00
-1. Sistema exibe mensagem "Nota inválida"
-1. Sistema não grava a nota
 
 ### ESTRUTURA DE DADOS
 
@@ -52,5 +44,4 @@ Digitar notas das avaliações
 
 ### REGRAS DE NEGÓCIO
 
-1. RN1 - Nota não pode ser menor que 1,00
-1. RN2 - Nota não pode ser maior que 10,00
+1. RN1 - Nota tem que ser 1.00 a 10.00
