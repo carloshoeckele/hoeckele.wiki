@@ -10,8 +10,8 @@ Efetua enturmação de alunos em turmas disponíveis
 
 ### Pré-Condições
 
-1. Ter executado CDU Cadastrar Aluno
-1. Ter executado CDU Cadastro de Turmas
+1. Ter executado CDU [Cadastro de Aluno](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Aluno)
+1. Ter executado CDU [Cadastro de Turma](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
 
 ### Fluxo Principal
 
@@ -42,9 +42,9 @@ Efetua enturmação de alunos em turmas disponíveis
 
 # Enturmação
 
-1. Aluno
-1. Turma
-1. DataHora
+1. [Aluno](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Aluno)
+1. [Turma](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
+1. Data Hora
 1. Usuário
 
 ### Regras de Negócio
