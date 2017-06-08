@@ -8,9 +8,9 @@ Digitação de Notas dos Trabalhos
 
 ### Pré-Condições
 
-1. Ter executado CDU Cadastrar Aluno
-1. Ter executado CDU Cadastro de Turmas link
-1. Ter executado CDU Cadastrar Professor
+1. Ter executado CDU [Cadastrar Aluno](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Aluno)
+1. Ter executado CDU [Cadastro de Turmas](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma) 
+1. Ter executado CDU [Cadastrar Professor](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Professor)
 
 ### Fluxo Principal
 
@@ -26,7 +26,6 @@ Digitação de Notas dos Trabalhos
 1. Se não professor clica em finalizar
 1. Sistema valida RN1
 1. Sistema exibe a mensagem "Notas salvas com sucesso"
-1. Sistema atualiza notas
 1. Sistema lança notas para os alunos
 1. Sistema valida RN2
 
@@ -36,7 +35,7 @@ Digitação de Notas dos Trabalhos
 
 1. Professor seleciona mais de um aluno para inserir nota
 1. Sistema exibe mensagem "Somente á permitido um aluno por vez"
-1. Sistema volta para o inicio da digitação das notas
+
 
 ### Estrutura de Dados
 
