@@ -9,9 +9,9 @@ Digitar notas das avaliações
 
 ### PRÉ-CONDIÇÕES
 
-1. Ter realizado o CDU Cadastro de aluno coloca link
-1. Ter realizado o CDU Cadastro de turma
-1. Ter realizado o CDU Enturmar aluno
+1. Ter realizado o CDU [Cadastro de aluno ](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Aluno)
+1. Ter realizado o CDU [Cadastro de turma](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
+1. Ter realizado o CDU [Enturmar aluno](https://github.com/carloshoeckele/hoeckele/wiki/Enturmar-Aluno)
 
 ### FLUXO PRINCIPAL
 
@@ -20,7 +20,6 @@ Digitar notas das avaliações
 1. Usuário seleciona turma
 1. Sistema exibe listagem de alunos
 1. Usuário seleciona o aluno desejado
-1. Usuário seleciona o bimestre desejado
 1. Usuário clica em "inserir nota"
 1. Usuário digita as notas
 1. Sistema valida regra RN1 - Nota tem que ser ente 1,00 a 10,00
@@ -29,7 +28,7 @@ Digitar notas das avaliações
 
 ### FLUXOS ALTERNATIVOS
 
-# Alternativa ao passo 9
+# Alternativa ao passo 8
 
 1. Usuário digita nota entre 1,00 a 10,00
 
@@ -38,9 +37,9 @@ Digitar notas das avaliações
 
 # NOTAS
 
-1. Aluno link
-1. Turma
-1. Bimestre
+1. [Aluno](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de--Aluno) 
+1. [Turma](https://github.com/carloshoeckele/hoeckele/wiki/Cadastro-de-Turma)
+
 
 ### REGRAS DE NEGÓCIO
 
